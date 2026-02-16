@@ -1,6 +1,6 @@
 # BANGLADESHI SOFTWARE COMPANIES and THEIR PROFILE
 
-"I found a list of 100 Bangladeshi software companies. I don’t remember who shared this post. But I’ve found the list saved in my local drive. Now sharing with the world to let them know this valuable information. Uncredited thanks to people who curated this list." - Md. Hafizur Rahman Arfin bhaiya. 
+"I found a list of 100 Bangladeshi software companies. I don’t remember who shared this post. But I’ve found the list saved in my local drive. Now sharing with the world to let them know this valuable information. Uncredited thanks to people who curated this list." - Md. Hafizur Rahman Arfin bhaiya. "
 
 1. BJIT Group
 
